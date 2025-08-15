@@ -104,7 +104,13 @@ const Projects = () => {
                   </h3>
                   <div className="flex space-x-2">
                     <a
-                      href={project.id === 1 ? "https://github.com/majanikoljic/coffee" : "https://github.com/majanikoljic"}
+                      href={
+                        project.id === 1 
+                          ? "https://github.com/majanikoljic/coffee" 
+                          : project.id === 2 
+                          ? "https://github.com/majanikoljic/bakery-frontend"
+                          : "https://github.com/majanikoljic"
+                      }
                       target="_blank"
                       rel="noopener noreferrer"
                       className="text-slate-400 hover:text-blue-600 transition-colors"
@@ -112,7 +118,13 @@ const Projects = () => {
                       <Github size={20} />
                     </a>
                     <a
-                      href={project.id === 1 ? "https://maisondecafe.netlify.app/" : "#"}
+                      href={
+                        project.id === 1 
+                          ? "https://maisondecafe.netlify.app/" 
+                          : project.id === 2 
+                          ? "https://majas-bakery-shop.netlify.app/"
+                          : "#"
+                      }
                       target="_blank"
                       rel="noopener noreferrer"
                       className="text-slate-400 hover:text-blue-600 transition-colors"
