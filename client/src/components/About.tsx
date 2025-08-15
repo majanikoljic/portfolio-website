@@ -2,10 +2,10 @@ import { Card } from "@/components/ui/card";
 
 const About = () => {
   const stats = [
-    { value: "50+", label: "Projects Completed", color: "bg-blue-50 text-blue-600" },
-    { value: "5+", label: "Years Experience", color: "bg-violet-50 text-violet-600" },
-    { value: "30+", label: "Happy Clients", color: "bg-green-50 text-green-600" },
-    { value: "20+", label: "Technologies", color: "bg-orange-50 text-orange-600" },
+    { value: "4+", label: "Projects Completed", color: "bg-blue-50 text-blue-600" },
+    { value: "3+", label: "Years Experience", color: "bg-violet-50 text-violet-600" },
+    { value: "1+", label: "Happy Clients", color: "bg-green-50 text-green-600" },
+    { value: "10+", label: "Technologies", color: "bg-orange-50 text-orange-600" },
   ];
 
   return (
@@ -16,7 +16,7 @@ const About = () => {
             About Me
           </h2>
           <p className="text-lg text-slate-600 max-w-2xl mx-auto">
-            Passionate developer with 5+ years of experience building scalable
+            Passionate Software Engineer with 3+ years of experience building modern
             web applications
           </p>
         </div>
@@ -24,16 +24,15 @@ const About = () => {
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           <div className="space-y-6">
             <p className="text-lg text-slate-600 leading-relaxed">
-              I'm a full-stack developer with a passion for creating intuitive
-              and efficient digital solutions. My journey in tech started with
-              curiosity about how things work, and has evolved into a career
-              focused on building applications that solve real-world problems.
+              I've recently completed a comprehensive Software Engineering program through Springboard,
+              where I gained hands-on experience in full-stack web development and modern coding practices.
+              I'm continuing to expand my skills through ongoing learning, driven by a passion for building
+              thoughtful, user-centered web experiences.
             </p>
             <p className="text-lg text-slate-600 leading-relaxed">
-              I specialize in modern web technologies including React, Node.js,
-              and cloud infrastructure. When I'm not coding, you'll find me
-              exploring new technologies, contributing to open source, or
-              sharing knowledge with the developer community.
+              I thrive on solving problems, collaborating with others, and bringing creative ideas to life
+              through clean, scalable code. I'm especially drawn to opportunities where I can contribute to
+              impactful projects, grow as a developer, and stay at the forefront of an ever-evolving tech landscape.
             </p>
 
             {/* Stats */}

@@ -6,7 +6,7 @@ const Hero = () => {
     // Create a dummy PDF download
     const link = document.createElement("a");
     link.href = "#";
-    link.download = "Alex_Chen_Resume.pdf";
+    link.download = "Maja_Nikoljic_Resume.pdf";
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
@@ -29,16 +29,16 @@ const Hero = () => {
           <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-slate-800 mb-6 leading-tight">
             Hi, I'm{" "}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-violet-600">
-              Alex Chen
+              Maja Nikoljic
             </span>
           </h1>
           <h2 className="text-xl sm:text-2xl text-slate-600 mb-8 font-medium">
-            Full Stack Developer & UI/UX Enthusiast
+            Software Engineer
           </h2>
           <p className="text-lg text-slate-600 mb-8 leading-relaxed max-w-lg">
-            I craft digital experiences that bridge the gap between beautiful
-            design and robust functionality. Passionate about creating scalable
-            solutions that make a difference.
+            I've recently completed a comprehensive Software Engineering program through Springboard,
+            where I gained hands-on experience in full-stack web development and modern coding practices.
+            Passionate about building thoughtful, user-centered web experiences.
           </p>
           <div className="flex flex-col sm:flex-row gap-4">
             <Button

@@ -6,20 +6,23 @@ const Skills = () => {
   const skillsRef = useRef<HTMLDivElement>(null);
 
   const technicalSkills = [
-    { name: "JavaScript / TypeScript", percentage: 90 },
-    { name: "React / Next.js", percentage: 85 },
+    { name: "JavaScript / React", percentage: 90 },
+    { name: "HTML / CSS", percentage: 90 },
+    { name: "React Router", percentage: 85 },
+    { name: "Python", percentage: 85 },
     { name: "Node.js / Express", percentage: 80 },
-    { name: "Python / Django", percentage: 75 },
-    { name: "AWS / Cloud Services", percentage: 70 },
+    { name: "MongoDB / MERN Stack", percentage: 80 },
   ];
 
   const technologies = [
-    { name: "React", icon: "⚛️" },
-    { name: "Node.js", icon: "🟢" },
+    { name: "HTML", icon: "🌐" },
+    { name: "CSS", icon: "🎨" },
     { name: "JavaScript", icon: "📜" },
+    { name: "React", icon: "⚛️" },
     { name: "Python", icon: "🐍" },
-    { name: "AWS", icon: "☁️" },
-    { name: "Docker", icon: "🐳" },
+    { name: "Node.js", icon: "🟢" },
+    { name: "Express", icon: "🚀" },
+    { name: "MongoDB", icon: "🍃" },
   ];
 
   useEffect(() => {

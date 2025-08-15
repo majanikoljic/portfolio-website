@@ -4,7 +4,7 @@ const Footer = () => {
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col md:flex-row justify-between items-center">
           <div className="text-center md:text-left mb-4 md:mb-0">
-            <p>&copy; 2024 Alex Chen. All rights reserved.</p>
+            <p>&copy; 2024 Maja Nikoljic. All rights reserved.</p>
             <p className="text-sm">Built with passion and modern web technologies</p>
           </div>
           <div className="flex space-x-6">

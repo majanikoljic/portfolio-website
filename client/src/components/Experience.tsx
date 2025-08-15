@@ -5,29 +5,29 @@ import { Download } from "lucide-react";
 const Experience = () => {
   const experiences = [
     {
-      title: "Senior Full Stack Developer",
-      company: "TechCorp Inc.",
-      duration: "2022 - Present",
+      title: "Software Engineer",
+      company: "Freelance & Personal Projects",
+      duration: "2021 - Present",
       description:
-        "Led development of scalable web applications serving 100k+ users. Mentored junior developers and implemented DevOps practices that reduced deployment time by 60%.",
+        "Developing full-stack web applications using modern technologies like React, Node.js, and MongoDB. Focused on creating user-centered experiences and implementing clean, scalable code practices.",
       color: "bg-blue-600",
       side: "left",
     },
     {
-      title: "Full Stack Developer",
-      company: "StartupXYZ",
-      duration: "2020 - 2022",
+      title: "Software Engineering Program",
+      company: "Springboard",
+      duration: "2023 - 2024",
       description:
-        "Built the company's core platform from ground up using React and Node.js. Implemented real-time features and optimized performance for mobile users.",
+        "Completed comprehensive Software Engineering bootcamp with hands-on experience in full-stack web development, modern coding practices, and industry-standard workflows.",
       color: "bg-violet-600",
       side: "right",
     },
     {
-      title: "Frontend Developer",
-      company: "WebAgency Pro",
-      duration: "2019 - 2020",
+      title: "Computer Science Coursework",
+      company: "College Studies",
+      duration: "2020 - 2021",
       description:
-        "Developed responsive websites and web applications for various clients. Specialized in modern CSS frameworks and JavaScript libraries.",
+        "Completed foundational computer science coursework covering programming fundamentals, data structures, algorithms, and software development principles.",
       color: "bg-green-600",
       side: "left",
     },
@@ -37,7 +37,7 @@ const Experience = () => {
     // Create a dummy PDF download
     const link = document.createElement("a");
     link.href = "#";
-    link.download = "Alex_Chen_Full_Resume.pdf";
+    link.download = "Maja_Nikoljic_Full_Resume.pdf";
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);

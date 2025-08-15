@@ -76,19 +76,19 @@ const Contact = () => {
     {
       icon: <Mail className="w-6 h-6 text-white" />,
       label: "Email",
-      value: "alex.chen@email.com",
+      value: "majanikoljic@gmail.com",
       bgColor: "bg-blue-600",
     },
     {
       icon: <Phone className="w-6 h-6 text-white" />,
       label: "Phone",
-      value: "+1 (555) 123-4567",
+      value: "Available upon request",
       bgColor: "bg-green-600",
     },
     {
       icon: <MapPin className="w-6 h-6 text-white" />,
       label: "Location",
-      value: "San Francisco, CA",
+      value: "Available for Remote Work",
       bgColor: "bg-violet-600",
     },
   ];

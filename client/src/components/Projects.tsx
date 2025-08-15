@@ -10,33 +10,43 @@ const Projects = () => {
   const projects = [
     {
       id: 1,
-      title: "E-Commerce Platform",
+      title: "Maison de Café",
       description:
-        "A full-stack e-commerce solution built with React, Node.js, and MongoDB. Features include user authentication, payment processing, and inventory management.",
+        "A modern café website built with React and responsive design. Features an elegant menu display, location information, and online ordering system with a warm, inviting user interface.",
       image:
-        "https://images.unsplash.com/photo-1555949963-aa79dcee981c?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400",
-      technologies: ["React", "Node.js", "MongoDB"],
+        "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400",
+      technologies: ["React", "CSS", "JavaScript"],
       category: "web",
     },
     {
       id: 2,
-      title: "Task Management App",
+      title: "Maja's Bakery",
       description:
-        "A cross-platform mobile app for team collaboration and task management. Built with React Native and featuring real-time updates, push notifications, and offline functionality.",
+        "A delightful bakery showcase website featuring product galleries, custom order forms, and integrated payment processing. Built with modern web technologies and optimized for mobile users.",
       image:
-        "https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400",
-      technologies: ["React Native", "Firebase", "Redux"],
-      category: "mobile",
+        "https://images.unsplash.com/photo-1578985545062-69928b1d9587?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400",
+      technologies: ["HTML", "CSS", "JavaScript"],
+      category: "web",
     },
     {
       id: 3,
-      title: "Analytics Dashboard",
+      title: "Space Travel",
       description:
-        "A comprehensive analytics dashboard with real-time data visualization, custom reporting, and API integrations. Built with Vue.js and D3.js for interactive charts.",
+        "An immersive space exploration application with interactive planet information, mission planning tools, and stunning visual effects. Features real-time space data and educational content.",
       image:
-        "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400",
-      technologies: ["Vue.js", "D3.js", "Express"],
-      category: "api",
+        "https://images.unsplash.com/photo-1446776877081-d282a0f896e2?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400",
+      technologies: ["React", "Node.js", "MongoDB"],
+      category: "web",
+    },
+    {
+      id: 4,
+      title: "Star Destroyer",
+      description:
+        "An interactive space-themed game built with modern web technologies. Features engaging gameplay, score tracking, and responsive controls optimized for both desktop and mobile devices.",
+      image:
+        "https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400",
+      technologies: ["JavaScript", "HTML", "CSS"],
+      category: "web",
     },
   ];
 
@@ -57,11 +67,9 @@ const Projects = () => {
       React: "bg-blue-100 text-blue-600",
       "Node.js": "bg-green-100 text-green-600",
       MongoDB: "bg-purple-100 text-purple-600",
-      "React Native": "bg-blue-100 text-blue-600",
-      Firebase: "bg-yellow-100 text-yellow-600",
-      Redux: "bg-red-100 text-red-600",
-      "Vue.js": "bg-green-100 text-green-600",
-      "D3.js": "bg-orange-100 text-orange-600",
+      JavaScript: "bg-yellow-100 text-yellow-600",
+      HTML: "bg-orange-100 text-orange-600",
+      CSS: "bg-pink-100 text-pink-600",
       Express: "bg-blue-100 text-blue-600",
     };
     return colors[tech] || "bg-gray-100 text-gray-600";

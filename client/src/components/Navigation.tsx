@@ -43,7 +43,7 @@ const Navigation = () => {
             onClick={() => scrollToSection("home")}
             className="text-xl font-bold text-slate-800 hover:text-blue-600 transition-colors"
           >
-            Alex Chen
+            Maja Nikoljic
           </button>
 
           {/* Desktop Navigation */}
