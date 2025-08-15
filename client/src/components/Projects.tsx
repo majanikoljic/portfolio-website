@@ -14,7 +14,7 @@ const Projects = () => {
         "A modern café website built with React and responsive design. Features an elegant menu display, location information, and online ordering system with a warm, inviting user interface.",
       image:
         "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400",
-      technologies: ["React", "CSS", "JavaScript"],
+      technologies: ["React.js", "Tailwind CSS", "Framer Motion", "GSAP", "Git", "Netlify"],
       category: "web",
     },
     {
@@ -24,7 +24,7 @@ const Projects = () => {
         "A delightful bakery showcase website featuring product galleries, custom order forms, and integrated payment processing. Built with modern web technologies and optimized for mobile users.",
       image:
         "https://images.unsplash.com/photo-1578985545062-69928b1d9587?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400",
-      technologies: ["HTML", "CSS", "JavaScript"],
+      technologies: ["Full Stack", "React.js", "Node.js", "MongoDB"],
       category: "web",
     },
     {
@@ -34,7 +34,7 @@ const Projects = () => {
         "An immersive space exploration application with interactive planet information, mission planning tools, and stunning visual effects. Features real-time space data and educational content.",
       image:
         "https://images.unsplash.com/photo-1446776877081-d282a0f896e2?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400",
-      technologies: ["React", "Node.js", "MongoDB"],
+      technologies: ["React.js", "React Router", "Node.js", "Netlify", "CSS Modules", "Git"],
       category: "web",
     },
     {
@@ -44,7 +44,7 @@ const Projects = () => {
         "An interactive space-themed game built with modern web technologies. Features engaging gameplay, score tracking, and responsive controls optimized for both desktop and mobile devices.",
       image:
         "https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400",
-      technologies: ["JavaScript", "HTML", "CSS"],
+      technologies: ["React.js", "JavaScript", "CSS"],
       category: "web",
     },
   ];
@@ -54,13 +54,19 @@ const Projects = () => {
 
   const getTechColor = (tech: string) => {
     const colors: Record<string, string> = {
-      React: "bg-blue-100 text-blue-600",
+      "React.js": "bg-blue-100 text-blue-600",
       "Node.js": "bg-green-100 text-green-600",
       MongoDB: "bg-purple-100 text-purple-600",
       JavaScript: "bg-yellow-100 text-yellow-600",
-      HTML: "bg-orange-100 text-orange-600",
       CSS: "bg-pink-100 text-pink-600",
-      Express: "bg-blue-100 text-blue-600",
+      "Tailwind CSS": "bg-teal-100 text-teal-600",
+      "Framer Motion": "bg-indigo-100 text-indigo-600",
+      GSAP: "bg-red-100 text-red-600",
+      Git: "bg-orange-100 text-orange-600",
+      Netlify: "bg-cyan-100 text-cyan-600",
+      "React Router": "bg-blue-100 text-blue-600",
+      "CSS Modules": "bg-pink-100 text-pink-600",
+      "Full Stack": "bg-gradient-to-r from-blue-100 to-green-100 text-gray-700",
     };
     return colors[tech] || "bg-gray-100 text-gray-600";
   };
