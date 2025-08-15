@@ -109,6 +109,8 @@ const Projects = () => {
                           ? "https://github.com/majanikoljic/coffee" 
                           : project.id === 2 
                           ? "https://github.com/majanikoljic/bakery-frontend"
+                          : project.id === 3
+                          ? "https://github.com/majanikoljic/Space-Travel"
                           : "https://github.com/majanikoljic"
                       }
                       target="_blank"
@@ -123,6 +125,8 @@ const Projects = () => {
                           ? "https://maisondecafe.netlify.app/" 
                           : project.id === 2 
                           ? "https://majas-bakery-shop.netlify.app/"
+                          : project.id === 3
+                          ? "https://travel-tospace.netlify.app/"
                           : "#"
                       }
                       target="_blank"
