@@ -156,9 +156,6 @@ const Projects = () => {
                     </Badge>
                   ))}
                 </div>
-                <Button className="w-full bg-gradient-to-r from-blue-600 to-violet-600 text-white py-3 rounded-lg font-medium hover:from-blue-700 hover:to-violet-700 transition-all duration-300 transform hover:scale-105">
-                  View Case Study
-                </Button>
               </CardContent>
             </Card>
           ))}
