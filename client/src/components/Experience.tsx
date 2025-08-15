@@ -7,9 +7,9 @@ const Experience = () => {
     {
       title: "Software Engineer",
       company: "Freelance & Personal Projects",
-      duration: "2021 - Present",
+      duration: "2025",
       description:
-        "Developing full-stack web applications using modern technologies like React, Node.js, and MongoDB. Focused on creating user-centered experiences and implementing clean, scalable code practices.",
+        "Building modern web applications using cutting-edge technologies. Focused on creating user-centered experiences and implementing clean, scalable code practices.",
       color: "bg-blue-600",
       side: "left",
     },
