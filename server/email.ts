@@ -50,25 +50,24 @@ export function createContactNotificationEmail(contactData: {
   subject: string;
   message: string;
 }) {
-  const subject = `New Contact Form Message: ${contactData.subject}`;
+  const subject = `Portfolio Contact: ${contactData.subject}`;
   
   const text = `
-New message from your portfolio website:
+New inquiry from ${contactData.firstName} ${contactData.lastName}
 
-From: ${contactData.firstName} ${contactData.lastName}
+Contact Details:
 Email: ${contactData.email}
 Subject: ${contactData.subject}
 
 Message:
 ${contactData.message}
 
----
-This message was sent through your portfolio contact form.
+Reply directly to ${contactData.email} to respond.
   `.trim();
 
   const html = `
     <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto;">
-      <h2 style="color: #1e293b;">New Contact Form Message</h2>
+      <h2 style="color: #1e293b;">New Portfolio Inquiry</h2>
       
       <div style="background: #f8fafc; padding: 20px; border-radius: 8px; margin: 20px 0;">
         <p><strong>From:</strong> ${contactData.firstName} ${contactData.lastName}</p>
@@ -82,7 +81,7 @@ This message was sent through your portfolio contact form.
       </div>
       
       <p style="color: #6b7280; font-size: 14px; margin-top: 20px;">
-        This message was sent through your portfolio contact form.
+        Reply directly to ${contactData.email} to respond.
       </p>
     </div>
   `;
