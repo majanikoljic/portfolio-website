@@ -65,7 +65,9 @@ const Hero = () => {
               <Github size={24} />
             </a>
             <a
-              href="#"
+              href="https://www.linkedin.com/in/maja-nikoljic/"
+              target="_blank"
+              rel="noopener noreferrer"
               className="text-slate-500 hover:text-blue-600 transition-colors text-2xl transform hover:scale-110 duration-300"
             >
               <Linkedin size={24} />

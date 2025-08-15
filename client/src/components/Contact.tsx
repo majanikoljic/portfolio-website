@@ -95,7 +95,7 @@ const Contact = () => {
 
   const socialLinks = [
     { icon: <Github className="w-6 h-6 text-white" />, href: "#" },
-    { icon: <Linkedin className="w-6 h-6 text-white" />, href: "#" },
+    { icon: <Linkedin className="w-6 h-6 text-white" />, href: "https://www.linkedin.com/in/maja-nikoljic/" },
     { icon: <Twitter className="w-6 h-6 text-white" />, href: "#" },
     { icon: <Mail className="w-6 h-6 text-white" />, href: "#" },
   ];
@@ -152,6 +152,8 @@ const Contact = () => {
                   <a
                     key={index}
                     href={link.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="w-12 h-12 bg-slate-700 hover:bg-blue-600 rounded-lg flex items-center justify-center transition-colors duration-300"
                   >
                     {link.icon}
