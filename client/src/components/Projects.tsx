@@ -5,7 +5,6 @@ import { Badge } from "@/components/ui/badge";
 import { Github, ExternalLink } from "lucide-react";
 
 const Projects = () => {
-  const [activeFilter, setActiveFilter] = useState("all");
 
   const projects = [
     {
@@ -50,17 +49,8 @@ const Projects = () => {
     },
   ];
 
-  const filters = [
-    { label: "All Projects", value: "all" },
-    { label: "Web Apps", value: "web" },
-    { label: "Mobile", value: "mobile" },
-    { label: "APIs", value: "api" },
-  ];
 
-  const filteredProjects =
-    activeFilter === "all"
-      ? projects
-      : projects.filter((project) => project.category === activeFilter);
+  const filteredProjects = projects;
 
   const getTechColor = (tech: string) => {
     const colors: Record<string, string> = {
@@ -80,7 +70,7 @@ const Projects = () => {
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <h2 className="text-3xl sm:text-4xl font-bold text-slate-800 mb-4">
-            Featured Projects
+            Projects
           </h2>
           <p className="text-lg text-slate-600 max-w-2xl mx-auto">
             A collection of projects that showcase my skills and passion for
@@ -88,23 +78,6 @@ const Projects = () => {
           </p>
         </div>
 
-        {/* Project Filters */}
-        <div className="flex flex-wrap justify-center gap-4 mb-12">
-          {filters.map((filter) => (
-            <Button
-              key={filter.value}
-              onClick={() => setActiveFilter(filter.value)}
-              variant={activeFilter === filter.value ? "default" : "outline"}
-              className={`px-6 py-2 rounded-full font-medium transition-all duration-300 ${
-                activeFilter === filter.value
-                  ? "bg-blue-600 text-white"
-                  : "bg-white text-slate-600 hover:bg-blue-600 hover:text-white border border-slate-200"
-              }`}
-            >
-              {filter.label}
-            </Button>
-          ))}
-        </div>
 
         {/* Projects Grid */}
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">

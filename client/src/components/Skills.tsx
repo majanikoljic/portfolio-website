@@ -12,6 +12,8 @@ const Skills = () => {
     { name: "Python", percentage: 85 },
     { name: "Node.js / Express", percentage: 80 },
     { name: "MongoDB / MERN Stack", percentage: 80 },
+    { name: "Git / Version Control", percentage: 85 },
+    { name: "Responsive Design", percentage: 85 },
   ];
 
   const technologies = [
@@ -23,6 +25,10 @@ const Skills = () => {
     { name: "Node.js", icon: "🟢" },
     { name: "Express", icon: "🚀" },
     { name: "MongoDB", icon: "🍃" },
+    { name: "Git", icon: "🔧" },
+    { name: "Bootstrap", icon: "💎" },
+    { name: "REST APIs", icon: "🔗" },
+    { name: "JSON", icon: "📋" },
   ];
 
   useEffect(() => {
