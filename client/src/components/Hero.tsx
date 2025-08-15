@@ -1,6 +1,6 @@
 import { Download, Code, Github, Linkedin, Twitter, Mail } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import heroImage from "@assets/IMG_6041_1755284439768.png";
+import heroImage from "@assets/img_6041_1755284636854.jpg";
 
 const Hero = () => {
   const handleDownloadResume = () => {
