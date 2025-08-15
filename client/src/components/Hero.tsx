@@ -3,13 +3,7 @@ import { Button } from "@/components/ui/button";
 
 const Hero = () => {
   const handleDownloadResume = () => {
-    // Create a dummy PDF download
-    const link = document.createElement("a");
-    link.href = "#";
-    link.download = "Maja_Nikoljic_Resume.pdf";
-    document.body.appendChild(link);
-    link.click();
-    document.body.removeChild(link);
+    window.open('https://docs.google.com/document/d/1HcG8M36ac5zx_tUChG-208K_gCXT37Ly4Bl4qQMVKbE/edit?tab=t.0', '_blank');
   };
 
   const handleViewWork = () => {
