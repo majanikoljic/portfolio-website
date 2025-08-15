@@ -1,6 +1,6 @@
 import { Download, Code, Github, Linkedin, Twitter, Mail } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import heroImage from "@assets/IMG_6039_1755283882822.jpg";
+import heroImage from "@assets/IMG_6041_1755284439768.PNG";
 
 const Hero = () => {
   const handleDownloadResume = () => {
@@ -80,7 +80,7 @@ const Hero = () => {
         <div className="animate-fade-in lg:order-first order-last">
           <img
             src={heroImage}
-            alt="Maja Nikoljic - Software Engineer"
+            alt="Maja Nikoljic - Software Engineer at work"
             className="rounded-2xl shadow-2xl w-full h-auto object-cover transform hover:scale-105 transition-transform duration-500"
           />
         </div>
