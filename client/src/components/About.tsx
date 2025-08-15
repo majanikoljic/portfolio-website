@@ -14,8 +14,9 @@ const About = () => {
             About Me
           </h2>
           <p className="text-lg text-slate-600 max-w-2xl mx-auto">
-            Passionate Software Engineer with 4+ years of experience building modern
-            web applications
+            Full-Stack Software Engineer specializing in React, Node.js, and modern web technologies. 
+            Fresh graduate from Springboard's intensive program with proven expertise in building 
+            production-ready applications that deliver exceptional user experiences.
           </p>
         </div>
 
