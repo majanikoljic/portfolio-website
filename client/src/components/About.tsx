@@ -2,7 +2,7 @@ import { Card } from "@/components/ui/card";
 
 const About = () => {
   const stats = [
-    { value: "3+", label: "Years Experience", color: "bg-violet-50 text-violet-600" },
+    { value: "4+", label: "Years Experience", color: "bg-violet-50 text-violet-600" },
     { value: "10+", label: "Technologies", color: "bg-orange-50 text-orange-600" },
   ];
 
@@ -14,7 +14,7 @@ const About = () => {
             About Me
           </h2>
           <p className="text-lg text-slate-600 max-w-2xl mx-auto">
-            Passionate Software Engineer with 3+ years of experience building modern
+            Passionate Software Engineer with 4+ years of experience building modern
             web applications
           </p>
         </div>
