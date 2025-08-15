@@ -25,7 +25,7 @@ const Experience = () => {
     {
       title: "Computer Science Coursework",
       company: "College Studies",
-      duration: "2022",
+      duration: "2020 - 2022",
       description:
         "Completed foundational computer science coursework covering programming fundamentals, data structures, algorithms, and software development principles.",
       color: "bg-green-600",
