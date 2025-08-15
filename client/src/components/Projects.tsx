@@ -104,7 +104,9 @@ const Projects = () => {
                   </h3>
                   <div className="flex space-x-2">
                     <a
-                      href="#"
+                      href="https://github.com/majanikoljic"
+                      target="_blank"
+                      rel="noopener noreferrer"
                       className="text-slate-400 hover:text-blue-600 transition-colors"
                     >
                       <Github size={20} />
@@ -143,6 +145,7 @@ const Projects = () => {
         <div className="text-center mt-12">
           <Button
             variant="outline"
+            onClick={() => window.open('https://github.com/majanikoljic', '_blank')}
             className="bg-white text-slate-700 border-2 border-slate-300 px-8 py-4 rounded-lg font-medium hover:border-blue-600 hover:text-blue-600 transition-all duration-300"
           >
             <Github className="w-4 h-4 mr-2" />

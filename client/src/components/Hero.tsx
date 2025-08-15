@@ -59,7 +59,9 @@ const Hero = () => {
           </div>
           <div className="flex space-x-6 mt-8">
             <a
-              href="#"
+              href="https://github.com/majanikoljic"
+              target="_blank"
+              rel="noopener noreferrer"
               className="text-slate-500 hover:text-blue-600 transition-colors text-2xl transform hover:scale-110 duration-300"
             >
               <Github size={24} />
