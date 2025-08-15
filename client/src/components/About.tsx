@@ -22,15 +22,16 @@ const About = () => {
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           <div className="space-y-6">
             <p className="text-lg text-slate-600 leading-relaxed">
-              I've recently completed a comprehensive Software Engineering program through Springboard,
-              where I gained hands-on experience in full-stack web development and modern coding practices.
-              I'm continuing to expand my skills through ongoing learning, driven by a passion for building
-              thoughtful, user-centered web experiences.
+              As a Software Engineer who recently completed an intensive full-stack development program through Springboard, 
+              I bring fresh expertise in modern web technologies and proven ability to build production-ready applications. 
+              My portfolio demonstrates proficiency across the entire development lifecycle, from responsive frontend interfaces 
+              to robust backend systems, with a focus on creating exceptional user experiences.
             </p>
             <p className="text-lg text-slate-600 leading-relaxed">
-              I thrive on solving problems, collaborating with others, and bringing creative ideas to life
-              through clean, scalable code. I'm especially drawn to opportunities where I can contribute to
-              impactful projects, grow as a developer, and stay at the forefront of an ever-evolving tech landscape.
+              I excel at translating complex problems into elegant, scalable solutions while maintaining clean, 
+              maintainable code. My collaborative approach and eagerness to learn make me a valuable team player 
+              who's ready to contribute from day one. I'm actively seeking opportunities to apply my skills 
+              in a dynamic environment where I can drive meaningful impact while continuing to grow as a developer.
             </p>
 
             {/* Stats */}
