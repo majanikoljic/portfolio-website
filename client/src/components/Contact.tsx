@@ -96,8 +96,7 @@ const Contact = () => {
   const socialLinks = [
     { icon: <Github className="w-6 h-6 text-white" />, href: "https://github.com/majanikoljic" },
     { icon: <Linkedin className="w-6 h-6 text-white" />, href: "https://www.linkedin.com/in/maja-nikoljic/" },
-    { icon: <Twitter className="w-6 h-6 text-white" />, href: "#" },
-    { icon: <Mail className="w-6 h-6 text-white" />, href: "#" },
+    { icon: <Mail className="w-6 h-6 text-white" />, href: "mailto:majanikoljic@gmail.com" },
   ];
 
   return (

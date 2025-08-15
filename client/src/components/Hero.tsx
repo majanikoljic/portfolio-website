@@ -78,12 +78,6 @@ const Hero = () => {
               href="#"
               className="text-slate-500 hover:text-blue-600 transition-colors text-2xl transform hover:scale-110 duration-300"
             >
-              <Twitter size={24} />
-            </a>
-            <a
-              href="#"
-              className="text-slate-500 hover:text-blue-600 transition-colors text-2xl transform hover:scale-110 duration-300"
-            >
               <Mail size={24} />
             </a>
           </div>
