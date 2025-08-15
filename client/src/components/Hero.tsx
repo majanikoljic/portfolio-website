@@ -30,9 +30,9 @@ const Hero = () => {
             Software Engineer
           </h2>
           <p className="text-lg text-slate-600 mb-8 leading-relaxed max-w-lg">
-            Full-Stack Software Engineer with expertise in React, Node.js, and modern web technologies. 
-            I build scalable, production-ready applications that drive business results and deliver 
-            exceptional user experiences. Ready to bring immediate value to your development team.
+            Software Engineer specializing in frontend development with full-stack capabilities. 
+            I create beautiful, responsive web applications using React and modern technologies, 
+            focusing on intuitive user interfaces that drive engagement and business growth.
           </p>
           <div className="flex flex-col sm:flex-row gap-4">
             <Button
