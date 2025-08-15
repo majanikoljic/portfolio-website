@@ -16,7 +16,7 @@ const Experience = () => {
     {
       title: "Software Engineering Program",
       company: "Springboard",
-      duration: "2023 - 2024",
+      duration: "2025",
       description:
         "Completed comprehensive Software Engineering bootcamp with hands-on experience in full-stack web development, modern coding practices, and industry-standard workflows.",
       color: "bg-violet-600",
