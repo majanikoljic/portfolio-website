@@ -78,8 +78,8 @@ const Hero = () => {
         </div>
         <div className="animate-fade-in lg:order-first order-last">
           <img
-            src="https://images.unsplash.com/photo-1527689368864-3a821dbccc34?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600"
-            alt="Professional developer workspace"
+            src="/attached_assets/IMG_6039_1755283882822.jpg"
+            alt="Maja Nikoljic - Software Engineer"
             className="rounded-2xl shadow-2xl w-full h-auto object-cover transform hover:scale-105 transition-transform duration-500"
           />
         </div>
