@@ -47,6 +47,16 @@ const Projects = () => {
       technologies: ["React.js", "JavaScript", "CSS"],
       category: "web",
     },
+    {
+      id: 5,
+      title: "Rating Website",
+      description:
+        "An interactive star rating application that allows users to submit feedback through an intuitive 5-star rating system. Built with modern JavaScript and featuring a clean, user-friendly interface with smooth interactions.",
+      image:
+        "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400",
+      technologies: ["JavaScript", "CSS", "HTML", "Vite", "Netlify"],
+      category: "web",
+    },
   ];
 
 
@@ -66,6 +76,8 @@ const Projects = () => {
       Netlify: "bg-cyan-100 text-cyan-600",
       "React Router": "bg-blue-100 text-blue-600",
       "CSS Modules": "bg-pink-100 text-pink-600",
+      HTML: "bg-gray-100 text-gray-600",
+      Vite: "bg-purple-100 text-purple-600",
       "Full Stack": "bg-gradient-to-r from-blue-100 to-green-100 text-gray-700",
     };
     return colors[tech] || "bg-gray-100 text-gray-600";
@@ -113,6 +125,8 @@ const Projects = () => {
                           ? "https://github.com/majanikoljic/Space-Travel"
                           : project.id === 4
                           ? "https://github.com/majanikoljic/Side-Effects"
+                          : project.id === 5
+                          ? "https://github.com/majanikoljic/rating-app"
                           : "https://github.com/majanikoljic"
                       }
                       target="_blank"
@@ -131,6 +145,8 @@ const Projects = () => {
                           ? "https://travel-tospace.netlify.app/"
                           : project.id === 4
                           ? "https://star-destroyer.netlify.app/"
+                          : project.id === 5
+                          ? "https://majas-rating-app.netlify.app/"
                           : "#"
                       }
                       target="_blank"
